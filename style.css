@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Libre+Baskerville:wght@400;700&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family:'Montserrat',sans-serif;
+    background:#0a0f2c;
+    color:white;
+    scroll-behavior:smooth;
+}
+
+body {
+    min-height: 100vh;
+}
+
+header{
+    background: rgba(10, 26, 47, 0.85);
+    backdrop-filter: blur(6px);
+    padding: 0 50px;
+    height: 100px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:100;
+}
+
+.logo img{
+    max-height:120px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav li{
+    margin:0 20px;
+    font-size:18px;
+    font-weight:400;
+}
+
+nav li a{
+    color:white;
+    padding:10px 20px;
+    border-radius:30px;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav li a:hover,
+nav li a.active{
+    background:rgba(255,255,255,0.2);
+}
+
+.hero {
+    background-image: url("images/img1.jpg");
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 130px;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+}
+
+.hero-text {
+    color: white;
+    font-size: 5rem;     
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.hero-subtext {
+    margin-top: 20px;
+    font-size: 42px;     
+    color: #f1f1f1;
+    letter-spacing: 1.5px;
+    line-height: 1.6;
+}
+
+footer {
+    background: rgba(10, 26, 47, 0.8);
+    backdrop-filter: blur(6px);
+    padding: 30px 0;
+    text-align: center;
+}
+
+.icon {
+    height: 60px;
+    margin: 0 15px;
+    transition: 0.3s ease;
+}
+
+.icon:hover {
+    transform: scale(1.2);
+}

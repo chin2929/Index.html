@@ -1,0 +1,197 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Libre+Baskerville:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+}
+
+body {
+  min-height: 100vh;
+  font-family: 'Montserrat', sans-serif;
+
+
+  background: radial-gradient(circle at 20% 30%, #5b21b6 0%, transparent 40%),
+              radial-gradient(circle at 80% 70%, #06b6d4 0%, transparent 40%),
+              #0a0f2c;
+  background-size: 200% 200%;
+  animation: moveBg 20s linear infinite;
+}
+
+@keyframes moveBg {
+  0% {
+    background-position: 0% 0%, 100% 100%, 0 0;
+  }
+  50% {
+    background-position: 100% 50%, 0% 50%, 0 0;
+  }
+  100% {
+    background-position: 0% 0%, 100% 100%, 0 0;
+  }
+}
+
+
+header {
+    background: rgba(10, 26, 47, 0.75);
+    backdrop-filter: blur(6px);
+    padding: 0 50px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+}
+
+.logo img {
+    max-height: 120px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav li {
+    margin: 0 20px;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+nav li a {
+    color: white;
+    padding: 10px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+
+nav li a:hover,
+nav li a.active {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+
+.product-section {
+    padding: 180px 60px 60px;
+    background: rgba(10, 26, 47, 0.85); 
+    border-radius: 16px;
+    margin: 40px auto;
+    max-width: 1400px;
+    color: #e0e7ff; 
+
+  background: radial-gradient(circle at 20% 30%, #5b21b6 0%, transparent 40%),
+              radial-gradient(circle at 80% 70%, #06b6d4 0%, transparent 40%),
+              rgba(10, 26, 47, 0.85);
+  background-size: 200% 200%;
+  animation: moveShopBg 25s linear infinite;
+}
+
+
+@keyframes moveShopBg {
+  0% {
+    background-position: 0% 0%, 100% 100%, 0 0;
+  }
+  50% {
+    background-position: 100% 50%, 0% 50%, 0 0;
+  }
+  100% {
+    background-position: 0% 0%, 100% 100%, 0 0;
+  }
+}
+.section-title{
+    text-align: center;
+    font-family: 'Libre Baskerville', serif;
+    font-weight: 400;
+    font-size: 3rem;
+    margin-bottom: 60px;
+    color:white;
+}
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.product-card {
+    position: relative;
+    background: #1b2a4a; 
+    border-radius: 16px;
+    overflow: hidden;
+    color: #e0e7ff;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    transition: 0.4s ease;
+    cursor: pointer;
+}
+
+.product-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.product-card p {
+    text-align: center;
+    font-size: 1.3rem;
+    font-weight: 400;
+    padding: 15px;
+}
+
+.card-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 172, 193, 0.75);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    opacity: 0;
+    transition: 0.3s ease;
+}
+
+.product-card:hover .card-overlay {
+    opacity: 1;
+}
+
+.product-card:hover img {
+    transform: scale(1.08);
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+
+footer {
+    background: rgba(10, 26, 47, 0.85);
+    color: #e0e7ff;
+    text-align: center;
+    padding: 30px;
+    margin-top: 60px;
+}
+
+
+@media (max-width: 768px) {
+    nav li {
+        font-size: 18px;
+        margin: 0 12px;
+    }
+
+    .section-title {
+        font-size: 2.2rem;
+    }
+
+    .product-section {
+        padding: 160px 20px 40px;
+    }
+}
